@@ -1,0 +1,23 @@
+# S1/S0 MECI with spin-flip TDA (triplet reference, multiplicity 3!). Plain TDDFT
+# gives the wrong dimensionality of the S1/S0 seam, so SF is used here.
+# In the SF manifold root 1 ~ S0 and root 2 ~ S1. Check <S^2> of both roots.
+! BHANDHLYP def2-SVP RIJCOSX def2/J TightSCF CI-OPT
+
+%maxcore 3000
+
+%tddft
+  SF      true
+  NRoots  5
+  IRoot   2
+  JRoot   1
+end
+
+%conical
+  ETol 1e-4
+end
+
+%geom
+  MaxIter 300
+end
+
+* xyzfile 0 3 4a_rot_guess.xyz

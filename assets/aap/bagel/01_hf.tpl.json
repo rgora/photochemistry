@@ -1,0 +1,19 @@
+{
+  "bagel": [
+    {
+      "title": "molecule",
+      "basis": "cc-pvdz",
+      "df_basis": "cc-pvdz-jkfit",
+      "angstrom": true,
+      "geometry": []
+    },
+    {
+      "title": "hf"
+    },
+    {
+      "title": "print",
+      "file": "hf.molden",
+      "orbitals": true
+    }
+  ]
+}

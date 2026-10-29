@@ -366,6 +366,24 @@ Finaly, we will attempt to locate the MECPs using MRSF-TDDFT using GAMESS(US) pa
 </details>
 
 <details>
+<summary><strong>🔆 Photoisomerization of an arylazopyrazole photoswitch (AAP 4a)</strong></summary>
+
+### 🔆 Photoisomerization of an arylazopyrazole photoswitch
+
+In this tutorial we map the excited-state landscape of the arylazopyrazole photoswitch 4a (minima, S1/S0 and S2/S1 conical intersections, singlet–triplet crossings, thermal transition states) with MRSF-TDDFT in OpenQP, and validate it with TDDFT (ORCA), ADC(2) (Turbomole) and XMS-CASPT2 (BAGEL). All jobs are submitted with the [qjob](https://github.com/rgora/qjob) wrappers at WCSS.
+
+### 📘 [Overview, environment and workflow](./AAP.MD)
+
+### 📘 [MRSF-TDDFT with OpenQP](./AAP_OPENQP.MD)
+
+### 📘 [ORCA: S0 minima, spectra, solvent, SOC](./AAP_ORCA.MD)
+
+### 📘 [Turbomole: ADC(2) check](./AAP_TURBO.MD)
+
+### 📘 [BAGEL: XMS-CASPT2 reference energies](./AAP_BAGEL.MD)
+</details>
+
+<details>
 <summary><strong>📊 TODO</strong></summary>
 
 ### 📊 [Project progress](./TODO.MD)

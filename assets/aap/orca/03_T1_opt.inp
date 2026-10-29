@@ -1,0 +1,7 @@
+# Lowest triplet minimum as an unrestricted ground-state triplet (UKS); for T2 use TDDFT
+# with IRootMult triplet. Start from the twisted guess.
+! UKS PBE0 D4 def2-TZVP RIJCOSX def2/J DefGrid3 TightSCF Opt Freq
+
+%maxcore 3000
+
+* xyzfile 0 3 4a_rot_guess.xyz

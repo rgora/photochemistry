@@ -1,0 +1,68 @@
+{
+  "bagel": [
+    {
+      "title": "molecule",
+      "basis": "cc-pvdz",
+      "df_basis": "cc-pvdz-jkfit",
+      "angstrom": true,
+      "geometry": []
+    },
+    {
+      "title": "hf"
+    },
+    {
+      "title": "casscf",
+      "nstate": 3,
+      "nspin": 0,
+      "nact": 4,
+      "nclosed": 54,
+      "active": [
+        54,
+        56,
+        57,
+        58
+      ],
+      "natocc": true,
+      "maxiter": 200,
+      "maxiter_micro": 200
+    },
+    {
+      "title": "optimize",
+      "target": 1,
+      "internal": false,
+      "maxiter": 200,
+      "method": [
+        {
+          "title": "caspt2",
+          "smith": {
+            "method": "caspt2",
+            "ms": "true",
+            "xms": "true",
+            "sssr": "true",
+            "shift": 0.2,
+            "frozen": "true",
+            "maxiter": 200
+          },
+          "nstate": 3,
+          "nspin": 0,
+          "nact": 4,
+          "nclosed": 54,
+          "active": [
+            54,
+            56,
+            57,
+            58
+          ],
+          "natocc": true,
+          "maxiter": 200,
+          "maxiter_micro": 200
+        }
+      ]
+    },
+    {
+      "title": "print",
+      "file": "final.molden",
+      "orbitals": true
+    }
+  ]
+}

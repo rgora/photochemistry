@@ -1,0 +1,35 @@
+{
+  "bagel": [
+    {
+      "title": "molecule",
+      "basis": "cc-pvdz",
+      "df_basis": "cc-pvdz-jkfit",
+      "angstrom": true,
+      "geometry": []
+    },
+    {
+      "title": "hf"
+    },
+    {
+      "title": "casscf",
+      "nstate": 3,
+      "nspin": 0,
+      "nact": 4,
+      "nclosed": 76,
+      "active": [
+        76,
+        78,
+        79,
+        80
+      ],
+      "natocc": true,
+      "maxiter": 200,
+      "maxiter_micro": 200
+    },
+    {
+      "title": "print",
+      "file": "casscf.molden",
+      "orbitals": true
+    }
+  ]
+}

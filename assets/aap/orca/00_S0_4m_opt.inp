@@ -1,0 +1,10 @@
+# S0 minimum of the model 4m (4a without the acrylohydroxamic group), PBE0-D4/def2-TZVP.
+! PBE0 D4 def2-TZVP RIJCOSX def2/J DefGrid3 TightSCF TightOpt Freq
+
+%maxcore 3000
+
+%geom
+  MaxIter 300
+end
+
+* xyzfile 0 1 4mE_cut.xyz

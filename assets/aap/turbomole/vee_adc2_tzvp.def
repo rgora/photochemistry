@@ -1,0 +1,35 @@
+
+
+a coord
+sy c1
+ired
+*
+b all def2-TZVP
+*
+eht
+
+
+
+scf
+iter
+200
+
+cc
+freeze
+*
+cbas
+*
+memory
+8000
+ricc2
+model adc(2)
+maxiter 200
+*
+exci
+irrep=a nexc=6 multiplicity=1
+irrep=a nexc=4 multiplicity=3
+spectrum states=all
+exprop states=all
+*
+*
+*

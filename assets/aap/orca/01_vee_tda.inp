@@ -1,0 +1,16 @@
+# Vertical singlet and triplet excitations (TDA) + SOC matrix elements at the S0 minimum.
+# Repeat with CAM-B3LYP (and wB97X-D3) and with CPCM(DMSO) - the experimental solvent.
+! PBE0 D4 def2-TZVP RIJCOSX def2/J DefGrid3 TightSCF
+# ! PBE0 D4 def2-TZVP RIJCOSX def2/J DefGrid3 TightSCF CPCM(DMSO)
+
+%maxcore 3000
+
+%tddft
+  TDA       true
+  NRoots    10
+  Triplets  true
+  DoSOC     true
+  DoNTO     true
+end
+
+* xyzfile 0 1 S0_E.xyz

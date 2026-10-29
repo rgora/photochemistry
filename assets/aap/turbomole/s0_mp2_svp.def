@@ -1,0 +1,31 @@
+
+
+a coord
+sy c1
+ired
+*
+b all def2-SVP
+*
+eht
+
+
+
+scf
+iter
+200
+
+cc
+freeze
+*
+cbas
+*
+memory
+8000
+ricc2
+model mp2
+maxiter 200
+geoopt mp2
+*
+*
+*
+*

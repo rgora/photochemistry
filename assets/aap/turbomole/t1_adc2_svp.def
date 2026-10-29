@@ -1,0 +1,33 @@
+
+
+a coord
+sy c1
+ired
+*
+b all def2-SVP
+*
+eht
+
+
+
+scf
+iter
+200
+
+cc
+freeze
+*
+cbas
+*
+memory
+8000
+ricc2
+model adc(2)
+maxiter 200
+geoopt adc(2) (a{3} 1)
+*
+exci
+irrep=a nexc=3 multiplicity=3
+*
+*
+*
