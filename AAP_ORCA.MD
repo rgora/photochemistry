@@ -91,7 +91,7 @@ T1 ([03_T1_opt.inp](./assets/aap/orca/03_T1_opt.inp)): an unrestricted ground-st
 ORCA can optimise conical intersections with `CI-OPT`. For S1/S0 this must be done with spin-flip TDA from a triplet reference (multiplicity 3); in the SF manifold root 1 ≈ S0 and root 2 ≈ S1 — [04_ciopt_S1S0_sf.inp](./assets/aap/orca/04_ciopt_S1S0_sf.inp):
 
 ```
-! BHANDHLYP def2-SVP RIJCOSX def2/J TightSCF CI-OPT
+! LibXC(BHANDHLYP) def2-SVP RIJCOSX def2/J TightSCF CI-OPT
 %tddft
   SF      true
   NRoots  5
@@ -103,6 +103,8 @@ end
 end
 * xyzfile 0 3 4a_rot_guess.xyz
 ```
+
+The functional must be the LibXC version `LibXC(BHANDHLYP)`: SF-TDA gradients need the third derivative of the functional, and with the native `BHANDHLYP` ORCA stops at the input check ("Third functional derivative of a B88 exchange-containing functional requested … Please, use the LibXC version"). Test the input with a short run (`%geom MaxIter 2 end`) before submitting the full optimisation.
 
 Check ⟨S²⟩ of both roots at the end: SF-TDA states are often spin-contaminated, which is the main reason to prefer MRSF. Compare the final structure with the MRSF MECI (`aap_geom.py`, RMSD).
 
